@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kopi Nusantara – Kedai Kopi Artisan</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER & NAVBAR -->
+  <header class="site-header">
+    <nav class="navbar" role="navigation" aria-label="Navigasi utama">
+      <div class="nav-brand">
+        <span class="brand-icon">☕</span>
+        <span class="brand-name">Kopi Nusantara</span>
+      </div>
+      <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" role="list">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#tentang">Tentang</a></li>
+        <li><a href="#produk">Produk</a></li>
+        <li><a href="#galeri">Galeri</a></li>
+        <li><a href="#kontak" class="nav-cta">Pesan Sekarang</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="beranda" aria-label="Selamat datang">
+      <div class="hero-bg-text" aria-hidden="true">KOPI</div>
+      <div class="hero-content">
+        <p class="hero-eyebrow">Sejak 2018 · Bandung, Jawa Barat</p>
+        <h1 class="hero-title">
+          Dari Biji ke <em>Cangkir</em>,<br />
+          Rasa yang Jujur
+        </h1>
+        <p class="hero-desc">
+          Kami memilih biji kopi terbaik dari petani lokal Sumatera, Flores, dan Toraja —
+          disangrai kecil-kecilan setiap pagi agar aromanya selalu segar sampai ke tanganmu.
+        </p>
+        <div class="hero-actions">
+          <a href="#produk" class="btn btn-primary">Lihat Menu</a>
+          <a href="#tentang" class="btn btn-ghost">Cerita Kami →</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="coffee-ring ring-1"></div>
+        <div class="coffee-ring ring-2"></div>
+        <div class="coffee-ring ring-3"></div>
+        <div class="coffee-cup">
+          <div class="cup-body">
+            <div class="steam s1"></div>
+            <div class="steam s2"></div>
+            <div class="steam s3"></div>
+            <div class="cup-liquid"></div>
+          </div>
+          <div class="cup-handle"></div>
+          <div class="cup-saucer"></div>
+        </div>
+      </div>
+      <div class="hero-stats" role="list">
+        <div class="stat" role="listitem">
+          <span class="stat-num">15+</span>
+          <span class="stat-label">Varian Kopi</span>
+        </div>
+        <div class="stat" role="listitem">
+          <span class="stat-num">8K+</span>
+          <span class="stat-label">Pelanggan Setia</span>
+        </div>
+        <div class="stat" role="listitem">
+          <span class="stat-num">6</span>
+          <span class="stat-label">Tahun Berdiri</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- TENTANG SECTION -->
+    <section class="tentang" id="tentang" aria-labelledby="tentang-heading">
+      <div class="tentang-inner">
+        <div class="tentang-text">
+          <p class="section-eyebrow">Tentang Kami</p>
+          <h2 id="tentang-heading">Kopi Bukan Sekadar Minuman</h2>
+          <p>
+            Kopi Nusantara lahir dari kecintaan Ardi Santoso terhadap kopi Indonesia
+            yang sesungguhnya. Ia percaya setiap tegukan harus bisa ditelusuri —
+            dari nama kebun, ketinggian tanam, hingga cara sangrai.
+          </p>
+          <p>
+            Kami bekerja langsung dengan 12 petani di 4 provinsi, membayar harga adil,
+            dan menyangrai setiap batch maksimal 48 jam sebelum dikirim. Tidak ada stok
+            lama, tidak ada kompromi.
+          </p>
+          <ul class="tentang-values" role="list">
+            <li>
+              <span class="value-icon">🌱</span>
+              <div>
+                <strong>Langsung dari Petani</strong>
+                <span>Tanpa perantara, harga adil</span>
+              </div>
+            </li>
+            <li>
+              <span class="value-icon">🔥</span>
+              <div>
+                <strong>Sangrai Segar Harian</strong>
+                <span>Maks. 48 jam sebelum kirim</span>
+              </div>
+            </li>
+            <li>
+              <span class="value-icon">📦</span>
+              <div>
+                <strong>Kemasan Ramah Lingkungan</strong>
+                <span>Kraft paper & tinta berbasis air</span>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="tentang-visual" aria-hidden="true">
+          <div class="tentang-card card-big">
+            <div class="card-img-placeholder beans">
+              <span>🫘</span>
+              <p>Biji Arabika<br />Gayo, Aceh</p>
+            </div>
+          </div>
+          <div class="tentang-card card-sm top">
+            <span>⚗️</span>
+            <p>Pour Over<br />Method</p>
+          </div>
+          <div class="tentang-card card-sm bot">
+            <span>🏔️</span>
+            <p>1.400 mdpl<br />Ketinggian Kebun</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PRODUK SECTION -->
+    <section class="produk" id="produk" aria-labelledby="produk-heading">
+      <div class="produk-header">
+        <p class="section-eyebrow">Menu Kami</p>
+        <h2 id="produk-heading">Pilihan Kopi Pilihan</h2>
+        <p class="produk-sub">Setiap varian dirancang untuk karakter tertentu — pilih sesuai waktu dan suasanamu.</p>
+      </div>
+
+      <div class="produk-grid">
+
+        <article class="produk-card featured" aria-label="Produk unggulan">
+          <div class="card-badge">Terlaris</div>
+          <div class="card-emoji" aria-hidden="true">☕</div>
+          <div class="card-body">
+            <p class="card-origin">Gayo, Aceh · Arabika</p>
+            <h3 class="card-name">Gayo Single Origin</h3>
+            <p class="card-desc">Karakter coklat hitam, sedikit herbal, dan aftertaste seperti brown sugar yang lama di lidah.</p>
+            <div class="card-meta">
+              <div class="card-tags">
+                <span class="tag">Medium Roast</span>
+                <span class="tag">Fruity</span>
+              </div>
+              <p class="card-price">Rp 65.000 / 200g</p>
+            </div>
+          </div>
+          <a href="#kontak" class="btn btn-primary btn-sm">Pesan</a>
+        </article>
+
+        <article class="produk-card">
+          <div class="card-emoji" aria-hidden="true">🌺</div>
+          <div class="card-body">
+            <p class="card-origin">Bajawa, Flores · Arabika</p>
+            <h3 class="card-name">Flores Bajawa</h3>
+            <p class="card-desc">Wangi bunga jasmine, body medium, keasaman cerah seperti jeruk yang lembut.</p>
+            <div class="card-meta">
+              <div class="card-tags">
+                <span class="tag">Light Roast</span>
+                <span class="tag">Floral</span>
+              </div>
+              <p class="card-price">Rp 70.000 / 200g</p>
+            </div>
+          </div>
+          <a href="#kontak" class="btn btn-outline btn-sm">Pesan</a>
+        </article>
+
+        <article class="produk-card">
+          <div class="card-emoji" aria-hidden="true">🏔️</div>
+          <div class="card-body">
+            <p class="card-origin">Toraja, Sulsel · Arabika</p>
+            <h3 class="card-name">Toraja Sapan</h3>
+            <p class="card-desc">Full body, earthy, dan pahit yang bersih — cocok untuk espresso maupun French press.</p>
+            <div class="card-meta">
+              <div class="card-tags">
+                <span class="tag">Dark Roast</span>
+                <span class="tag">Earthy</span>
+              </div>
+              <p class="card-price">Rp 72.000 / 200g</p>
+            </div>
+          </div>
+          <a href="#kontak" class="btn btn-outline btn-sm">Pesan</a>
+        </article>
+
+        <article class="produk-card">
+          <div class="card-emoji" aria-hidden="true">🌿</div>
+          <div class="card-body">
+            <p class="card-origin">Kintamani, Bali · Arabika</p>
+            <h3 class="card-name">Kintamani Sunrise</h3>
+            <p class="card-desc">Diproses natural dengan sentuhan manis seperti stroberi matang dan coklat susu.</p>
+            <div class="card-meta">
+              <div class="card-tags">
+                <span class="tag">Natural Process</span>
+                <span class="tag">Sweet</span>
+              </div>
+              <p class="card-price">Rp 68.000 / 200g</p>
+            </div>
+          </div>
+          <a href="#kontak" class="btn btn-outline btn-sm">Pesan</a>
+        </article>
+
+        <article class="produk-card">
+          <div class="card-emoji" aria-hidden="true">⚡</div>
+          <div class="card-body">
+            <p class="card-origin">Blend Khas · Robusta+Arabika</p>
+            <h3 class="card-name">Nusantara Blend</h3>
+            <p class="card-desc">Blend harian kami — crema tebal, body penuh, energi kuat untuk memulai pagi.</p>
+            <div class="card-meta">
+              <div class="card-tags">
+                <span class="tag">Espresso</span>
+                <span class="tag">Strong</span>
+              </div>
+              <p class="card-price">Rp 55.000 / 200g</p>
+            </div>
+          </div>
+          <a href="#kontak" class="btn btn-outline btn-sm">Pesan</a>
+        </article>
+
+        <article class="produk-card card-promo">
+          <div class="card-emoji" aria-hidden="true">🎁</div>
+          <div class="card-body">
+            <p class="card-origin">Paket Hemat</p>
+            <h3 class="card-name">Starter Pack</h3>
+            <p class="card-desc">Coba 3 varian single origin pilihan kami — cocok untuk yang baru mulai perjalanan kopi.</p>
+            <div class="card-meta">
+              <div class="card-tags">
+                <span class="tag">3 Produk</span>
+                <span class="tag">Hemat 20%</span>
+              </div>
+              <p class="card-price">Rp 160.000 / set</p>
+            </div>
+          </div>
+          <a href="#kontak" class="btn btn-primary btn-sm">Pesan</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- GALERI / KEUNGGULAN -->
+    <section class="galeri" id="galeri" aria-labelledby="galeri-heading">
+      <div class="galeri-intro">
+        <p class="section-eyebrow">Cara Kami</p>
+        <h2 id="galeri-heading">Dari Kebun ke Cangkirmu</h2>
+      </div>
+      <div class="galeri-grid" role="list">
+        <div class="galeri-item g-tall" role="listitem">
+          <div class="galeri-img">🌄</div>
+          <div class="galeri-caption">
+            <strong>Panen di Ketinggian</strong>
+            <span>Hanya biji merah matang yang dipilih tangan</span>
+          </div>
+        </div>
+        <div class="galeri-item" role="listitem">
+          <div class="galeri-img">⚗️</div>
+          <div class="galeri-caption">
+            <strong>Proses Basah</strong>
+            <span>Fermentasi 36 jam untuk keasaman yang bersih</span>
+          </div>
+        </div>
+        <div class="galeri-item" role="listitem">
+          <div class="galeri-img">🔥</div>
+          <div class="galeri-caption">
+            <strong>Sangrai Kecil</strong>
+            <span>Batch 3 kg, dikontrol manual setiap menit</span>
+          </div>
+        </div>
+        <div class="galeri-item g-wide" role="listitem">
+          <div class="galeri-img">📦</div>
+          <div class="galeri-caption">
+            <strong>Kemas & Kirim</strong>
+            <span>Vacuum seal, kraft paper, langsung ke pintumu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONI -->
+    <section class="testimoni" aria-labelledby="testimoni-heading">
+      <p class="section-eyebrow" style="text-align:center;">Kata Mereka</p>
+      <h2 id="testimoni-heading" style="text-align:center;">Pelanggan Bicara</h2>
+      <div class="testimoni-flex">
+        <blockquote class="testi-card">
+          <p>"Gayo Single Origin-nya beda banget dari kopi supermarket. Sekali coba, langsung pesan 3 bungkus lagi."</p>
+          <footer>— Rahma D., Barista rumahan, Jakarta</footer>
+        </blockquote>
+        <blockquote class="testi-card testi-highlight">
+          <p>"Suka banget transparansinya — ada info petani, ketinggian kebun, tanggal sangrai. Ini yang membedakan mereka."</p>
+          <footer>— Dimas P., Coffee enthusiast, Bandung</footer>
+        </blockquote>
+        <blockquote class="testi-card">
+          <p>"Starter pack-nya worth it banget. Bisa compare 3 origin sekaligus. Sekarang jadi langganan rutin tiap bulan."</p>
+          <footer>— Sari W., WFH mom, Surabaya</footer>
+        </blockquote>
+      </div>
+    </section>
+
+    <!-- KONTAK / CTA -->
+    <section class="kontak" id="kontak" aria-labelledby="kontak-heading">
+      <div class="kontak-inner">
+        <div class="kontak-text">
+          <p class="section-eyebrow">Hubungi Kami</p>
+          <h2 id="kontak-heading">Siap Pesan atau Ada Pertanyaan?</h2>
+          <p>Kami melayani pemesanan via WhatsApp, tersedia Senin–Sabtu pukul 08.00–17.00 WIB. Pengiriman ke seluruh Indonesia.</p>
+          <address class="kontak-info">
+            <div class="info-row">
+              <span aria-hidden="true">📍</span>
+              <span>Jl. Setiabudhi No. 42, Bandung, Jawa Barat</span>
+            </div>
+            <div class="info-row">
+              <span aria-hidden="true">📱</span>
+              <a href="https://wa.me/6281234567890">+62 812-3456-7890</a>
+            </div>
+            <div class="info-row">
+              <span aria-hidden="true">✉️</span>
+              <a href="mailto:halo@kopinusantara.id">halo@kopinusantara.id</a>
+            </div>
+            <div class="info-row">
+              <span aria-hidden="true">📸</span>
+              <a href="#">@kopinusantara</a>
+            </div>
+          </address>
+        </div>
+        <div class="kontak-form-wrap">
+          <form class="kontak-form" aria-label="Formulir pesan">
+            <div class="form-group">
+              <label for="nama">Nama</label>
+              <input type="text" id="nama" name="nama" placeholder="Nama lengkapmu" required />
+            </div>
+            <div class="form-group">
+              <label for="wa">Nomor WhatsApp</label>
+              <input type="tel" id="wa" name="wa" placeholder="08xx-xxxx-xxxx" required />
+            </div>
+            <div class="form-group">
+              <label for="produk-pilih">Produk yang diminati</label>
+              <select id="produk-pilih" name="produk-pilih">
+                <option value="">— Pilih produk —</option>
+                <option>Gayo Single Origin</option>
+                <option>Flores Bajawa</option>
+                <option>Toraja Sapan</option>
+                <option>Kintamani Sunrise</option>
+                <option>Nusantara Blend</option>
+                <option>Starter Pack</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="pesan">Pesan / Pertanyaan</label>
+              <textarea id="pesan" name="pesan" rows="4" placeholder="Tuliskan pertanyaan atau detail pesananmu..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Kirim Pesan via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-icon">☕</span>
+        <span class="brand-name">Kopi Nusantara</span>
+        <p>Kopi artisan dari bumi Indonesia, untuk meja sarapanmu di mana saja.</p>
+        <div class="footer-sosmed" aria-label="Media sosial">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TT</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+          <a href="#" aria-label="Tokopedia">TP</a>
+        </div>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <div class="footer-col">
+          <h4>Produk</h4>
+          <ul role="list">
+            <li><a href="#produk">Single Origin</a></li>
+            <li><a href="#produk">Blend</a></li>
+            <li><a href="#produk">Starter Pack</a></li>
+            <li><a href="#produk">Merchandise</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Perusahaan</h4>
+          <ul role="list">
+            <li><a href="#tentang">Tentang Kami</a></li>
+            <li><a href="#galeri">Proses Kami</a></li>
+            <li><a href="#kontak">Kontak</a></li>
+            <li><a href="#">Blog Kopi</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul role="list">
+            <li><a href="#">Pengiriman</a></li>
+            <li><a href="#">Langganan Bulanan</a></li>
+            <li><a href="#">Reseller</a></li>
+            <li><a href="#">Korporat</a></li>
+          </ul>
+        </div>
+      </nav>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2024 Kopi Nusantara. Dibuat dengan ❤️ di Bandung.</p>
+      <p>NIB: 1234567890 · PIRT: 2.09.3273.01</p>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile nav toggle
+    const toggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+    toggle.addEventListener('click', () => {
+      const open = toggle.getAttribute('aria-expanded') === 'true';
+      toggle.setAttribute('aria-expanded', String(!open));
+      navLinks.classList.toggle('open');
+    });
+
+    // Close nav on link click (mobile)
+    navLinks.querySelectorAll('a').forEach(a => {
+      a.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+
+    // Header scroll style
+    window.addEventListener('scroll', () => {
+      document.querySelector('.site-header').classList.toggle('scrolled', window.scrollY > 60);
+    });
+
+    // Intersection observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.produk-card, .galeri-item, .testi-card, .tentang-card').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+
+    // Form submit
+    document.querySelector('.kontak-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const nama = document.getElementById('nama').value;
+      const wa = document.getElementById('wa').value;
+      const produk = document.getElementById('produk-pilih').value;
+      const pesan = document.getElementById('pesan').value;
+      const msg = encodeURIComponent(`Halo Kopi Nusantara! Saya ${nama}.\nProduk: ${produk}\n${pesan}`);
+      window.open(`https://wa.me/6281234567890?text=${msg}`, '_blank');
+    });
+  </script>
+
+</body>
+</html>
